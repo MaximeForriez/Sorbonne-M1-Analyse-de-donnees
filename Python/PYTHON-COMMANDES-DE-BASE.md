@@ -38,7 +38,7 @@ Par ailleurs, les tutoriels sur `Youtube` sont très nombreux en français.
 
 ## Position du cours par rapport au langage `Python`
 
-« Un préjugé récurrent voudrait que les S.H.S. se montrent méfiantes à l'égard de nouveautés technologiques et, à ce titre, se tiennent à distance des évolutions informatiques. Non seulement ce préjugé est faux, en témoignant les traditions poussées d'analyse statistique en sciences sociales ou l'usage des historiens et des archéologues des bases de données, mais a pour conséquence de limiter l'appropriation de ces outils » (Schutz & Bussonnier, 2020, p. III). Avec ce cours d'analyse de données, c'est l'occasion pour vous, si vous vous reconnaissez dans cette citation, de pouvoir découvrir et apprendre les outils informatiques indispensables de nos jours. L'objectif de ce cours n'est pas d'être exhaustif. Il s'agit de vous donner les bases dans un contexte précis, ici l'analyse de données géographiques, afin que vous puissez effectuer vos analyses de données sereinement.
+« Un préjugé récurrent voudrait que les S.H.S. se montrent méfiantes à l'égard de nouveautés technologiques et, à ce titre, se tiennent à distance des évolutions informatiques. Non seulement ce préjugé est faux, en témoignant les traditions poussées d'analyse statistique en sciences sociales ou l'usage des historiens et des archéologues des bases de données, mais a pour conséquence de limiter l'appropriation de ces outils » (Schutz & Bussonnier, 2020, p. III). Avec ce cours d'analyse de données, c'est l'occasion pour vous, si vous vous reconnaissez dans cette citation, de pouvoir découvrir et apprendre les outils informatiques indispensables de nos jours. L'objectif de ce cours n'est pas d'être exhaustif. Il s'agit de vous donner les bases dans un contexte précis, ici l'analyse de données géographiques, afin que vous puissiez effectuer vos analyses de données sereinement.
 
 Vous allez apprendre à programmer pour produire des analyses géographiques. Quelles sont les conséquences de cette apprentissage dans la manière d'étudier ou de faire de la géographie.
 
@@ -48,7 +48,7 @@ Vous allez apprendre à programmer pour produire des analyses géographiques. Qu
 
 3. Encourager votre créativité pour résoudre des problèmes
 
-4. Acquérir une compétence professsionnelle utile tout au long de votre vie
+4. Acquérir une compétence professionnelle utile tout au long de votre vie
 
 5. Renforcer votre confiance en vous
 
@@ -99,7 +99,7 @@ Quelles sont les raisons poussant les géographes à programmer ?
 
 3. L'inexistence des données, sauf si on les reconstitue avec d'autres données
 
-4. L'inexistence de logiciels économiquement abordables (chéreté des licences)
+4. L'inexistence de logiciels économiquement abordables (cherté des licences)
 
 5. La nécessité d'utiliser plusieurs logiciels pour un même jeu de données (ce qui est pénible)
 
