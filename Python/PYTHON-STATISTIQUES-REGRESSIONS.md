@@ -104,8 +104,10 @@ On peut l'hypothèse qu'il existe une variable dépendante `Y`, reliée à des v
 
 ## La régression logistique
 
-La régression logistique se calcule soit sur des variables qualitatives, soit sur des variables quantitatives. La régression s'effectue sur la probabilité d'avvoir l'une ou l'autre des valeurs de la variable dépendante par rapport aux variables indépendantes.
+La régression logistique se calcule soit sur des variables qualitatives, soit sur des variables quantitatives. La régression s'effectue sur la probabilité d'avoir l'une ou l'autre des valeurs de la variable dépendante par rapport aux variables indépendantes.
 
 On utilise la bibliothèque `Patsy`, notamment la fonction `dmatrice(...)` pour faire un T.D.C.
 
+## Notes de bas de page
 
+[^1]: En anglais : *Ordinary Least Square* (O.L.S.)

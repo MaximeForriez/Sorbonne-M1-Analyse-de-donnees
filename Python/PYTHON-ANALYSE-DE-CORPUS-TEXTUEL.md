@@ -24,7 +24,7 @@ Il existe quatre étapes pour réaliser ce traitement :
 
 ### Constituer un corpus
 
-On utilise la bibliothèque `Wikipedia`.  faire des recherches sur Wikipédia, ici sur le mot « cancer ».
+On utilise la bibliothèque `Wikipedia` pour faire des recherches sur Wikipédia, ici sur le mot « cancer ».
 
 ```
     import wikipedia as wp

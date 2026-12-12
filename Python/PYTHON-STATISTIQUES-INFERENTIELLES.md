@@ -46,7 +46,7 @@ Le calcul de la $p$-valeur du test est : `test[1]`.
     ecarttype = echantillon.std()
 ```
 
-4. Calculer un intervalle de confiance avec l'ereur standard `sem`
+4. Calculer un intervalle de confiance avec l'erreur standard `sem`
 
 ```
     from scipy.stats import sem, norm
@@ -55,7 +55,7 @@ Le calcul de la $p$-valeur du test est : `test[1]`.
     intervalle = norm.interval(0.95, loc = moyenne, scale = erreur)
 ```
 
-- `0.95` signifique que l'on opère à tester à 95 %.
+- `0.95` signifie que que l'on opère à tester à 95 %.
 
 - `intervalle[0]` correspond à l'intervalle minimal.
 

@@ -25,13 +25,13 @@ En informatique, on distingue les données en fonction de leur format. Cela se r
 ### Lire un fichier textuel - méthode 1
 
 ```
-    fichier = open("./fichier.csv", "r")
+    fichier = open("./fichier.csv", "r", encoding="utf-8")
     contenu = fichier.read()
     fichier.close()
     print(contenu[:])
 ```
 
-- `"./fichier.csv"` est à compléter. Cela indique le répertoire. ``./` indique le répertoire courant (dossier racine). Pour indiquer un répertoire à partir d'un dossier racine, on tape `./src/fichier.csv`. On peut également mettre l'adresse absolue.
+- `"./fichier.csv"` est à compléter. Cela indique le répertoire. `./` indique le répertoire courant (dossier racine). Pour indiquer un répertoire à partir d'un dossier racine, on tape `./src/fichier.csv`. On peut également mettre l'adresse absolue.
 
 - `"r"` indique le type de permission sur les données ouvertes. Ici, cela signifie *read*, lecture.
 
@@ -40,7 +40,7 @@ En informatique, on distingue les données en fonction de leur format. Cela se r
 ### Lire un fichier textuel - méthode 2
 
 ```
-    with open("./fichier.csv", "r") as fichier:
+    with open("./fichier.csv", "r", encoding="utf-8") as fichier:
         contenu = fichier.read()
     print(contenu[:])
 ```
@@ -48,7 +48,7 @@ En informatique, on distingue les données en fonction de leur format. Cela se r
 ### Écrire un fichier textuel
 
 ```
-    with open("./fichier.csv", "w") as fichier:
+    with open("./fichier.csv", "w", encoding="utf-8") as fichier:
         contenu = fichier.write("cle": valeur)
 ```
 
@@ -79,7 +79,7 @@ La commande permet de lister les fichiers ayant un format `Excel`.
 ```
     import requests as req
     info = req.get("https://lemonde.fr")
-    with open("sauvegarde-Monde.txt","w") as fichier:
+    with open("sauvegarde-Monde.txt","w", encoding="utf-8") as fichier:
         fichier.write(info.text)
 ```
 
@@ -95,7 +95,7 @@ Les données lues forment souvent des [listes](./PYTHON-COMMANDES-DE-BASE.md). P
 Dans le cas d'un fichier textuel, il est possible de lire les données ligne par ligne.
 
 ```
-    with open("./data/csv","r") as fichier:
+    with open("./data/csv","r", encoding="utf-8") as fichier:
         contenu = fichier.readlines()
     print(contenu[0][:])
     donnees = []
@@ -129,9 +129,9 @@ La bibliothèque `Pandas` permet de :
 
 - traiter des statistiques.
 
-`Pandas` sert souvent de référence. Des bibliothèques spécifiques vont utiliser un vocabulaire et des conventinos de nommage similaire.
+`Pandas` sert souvent de référence. Des bibliothèques spécifiques vont utiliser un vocabulaire et des conventions de nommage similaire.
 
-`Pandas` a été développé par Wes McKinney à partir de 2008 pour répondre à ses besions d'analyse financière d'évolutions temporelles.
+`Pandas` a été développé par Wes McKinney à partir de 2008 pour répondre à ses besoins d'analyse financière d'évolutions temporelles.
 
 ### Documentation
 
@@ -368,7 +368,7 @@ Voici quelques méthodes filtrantes :
 
 ### Relier des informations de tableaux différents
 
-Il est possible de passer par un dictionnaire en utilisant la fonction ``dict(...)`.
+Il est possible de passer par un dictionnaire en utilisant la fonction `dict(...)`.
 
 Il est possible de joindre des tableaux en utilisant la fonction `join(...)`.
 

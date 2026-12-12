@@ -27,7 +27,7 @@ En complément : [https://fxjollois.github.io/cours-2019-2020/lp-iot--python-ds/
     print(decomposition)
 ```
 
-- `PCA` signifie *Principal Components Analysis*. Il faut retenir que, en général, l'abréviation anglaise des méthodes statistiques premd de retrouver les fonctions sur `Python`.
+- `PCA` signifie *Principal Components Analysis*. Il faut retenir que, en général, l'abréviation anglaise des méthodes statistiques permet de retrouver les fonctions sur `Python`.
 
 - `n_components` détermine le nombre d'axes factoriels choisi, ici `3`.
 
@@ -361,7 +361,3 @@ Pour « couper » l'arbre, on tape :
 - Il existe également `criterion = 'maxclust'`.
 
 - Il existe les méthodes `groupby()` et `agg()`.
-
-# Notes de bas de page
-
-[^1]: En anglais : *Ordinary Least Square* (O.L.S.)

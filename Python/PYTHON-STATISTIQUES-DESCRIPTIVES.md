@@ -1,10 +1,12 @@
 # Statistique descriptive en `Python`
 
+Ce chapitre présente les différents outils pour réaliser des analyses univariées et des analyses bivariées.
+
 ## Analyse univariée des données avec `Pandas`
 
 ### Dénombrer
 
-Il est possible de compter le nombre d'occurrences de chaque élément de la colonne et de l'aficher dans une nouvelle série. Par exemple, on peut calculer les effectifs d'une variable qualitative.
+Il est possible de compter le nombre d'occurrences de chaque élément de la colonne et de l'afficher dans une nouvelle série. Par exemple, on peut calculer les effectifs d'une variable qualitative.
 
 ```
     donnees["nom de la colonne"].value_counts(normalize=True)

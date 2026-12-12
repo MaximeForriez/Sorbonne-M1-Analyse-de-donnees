@@ -131,7 +131,7 @@ Il existe trois bibliothèques pour faire des visualisations de données :
 
     - `pie.(x, labels = donnees.index)` définit un diagramme circulaire
 
-    - `plot.plot(x, y, "o-", label = "titre de la courbe de la légende")` définit une coube avec deux listes. `o-` définit la forme de la courbe. Il est à noter que, pour que le paramètre `label` fonctionne, il faut ajouter `plt.legends()` avant l'instruction `plot.show()`.
+    - `plot.plot(x, y, "o-", label = "titre de la courbe de la légende")` définit une courbe avec deux listes. `o-` définit la forme de la courbe. Il est à noter que, pour que le paramètre `label` fonctionne, il faut ajouter `plt.legends()` avant l'instruction `plot.show()`.
 
     - `.scatter(x, y, s=1, alpha = 0.3)` définit un nuage de points. Le paramètre `s` définit la taille des points. Le paramètre `alpha` définit la transparence.
 
@@ -221,7 +221,7 @@ Pour combler ces défauts, on utilise `Matplotlib`.
 
 ## Construire une carte avec `GeoPandas`
 
-Il est possible constuire directement une carte avec `Python` à partir de vos données statistiques. La bibliothèque `GeoPandas` peut lire des *shapefile* (`*.shp`). Elle manipule :
+Il est possible construire directement une carte avec `Python` à partir de vos données statistiques. La bibliothèque `GeoPandas` peut lire des *shapefile* (`*.shp`). Elle manipule :
 
 - des points ;
 
@@ -286,7 +286,7 @@ Il existe de nombreux attributs et méthodes :
 
 - *etc*.
 
-## Constuire des figures interatives
+## Construire des figures interactives
 
 Il existe trois bibliothèques :
 
